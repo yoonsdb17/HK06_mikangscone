@@ -59,6 +59,8 @@ npm run preview
 
 `preview/mikang-preview.html`이 만들어져요. 미리보기에서는 브라우저 창을 쓰면 "웹 사용 중", 창을 내리거나 바탕화면을 누르면 "바탕화면"으로 바뀌고, 화면 왼쪽·오른쪽 끝의 점선 띠에 마우스를 대면 최근 메모가 나와요. claude.ai에서 열면 API 키 없이 Claude 정리도 동작해요.
 
+Netlify에서는 `netlify.toml` 설정으로 이 미리보기를 `dist/index.html`에 생성하고 사이트의 첫 페이지로 배포해요. Electron 앱 빌드와는 별도예요.
+
 ## 실행하기 (개발용)
 
 Node.js 22.12 이상이 필요해요.
