@@ -267,7 +267,13 @@ body{overflow:hidden}
 #stage .toasts{pointer-events:none}
 #stage.dock-hidden .dock{pointer-events:none}`;
 
-const page = `<title>PeeKit 미리보기</title>
+const page = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WPKB82NH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<title>PeeKit 미리보기</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
