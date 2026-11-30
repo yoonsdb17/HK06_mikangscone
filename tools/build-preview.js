@@ -267,7 +267,7 @@ body{overflow:hidden}
 #stage .toasts{pointer-events:none}
 #stage.dock-hidden .dock{pointer-events:none}`;
 
-const page = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WPKB82NH"></script>
+const page = <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WS8FNVZK"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
